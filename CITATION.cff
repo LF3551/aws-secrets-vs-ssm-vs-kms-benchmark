@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "Secrets Manager vs Parameter Store vs KMS: 300 Workers Asked for Config, None Got It — Reproducible Benchmark (aws-secrets-vs-ssm-vs-kms-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/aws-secrets-vs-ssm-vs-kms-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/security/secrets-manager-vs-parameter-store-vs-kms-limits-cost"
+license: MIT
+date-released: "2026-12-30"
+preferred-citation:
+  type: article
+  title: "Secrets Manager vs Parameter Store vs KMS: 300 Workers Asked for Config, None Got It"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  issn: "3057-7128"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/security/secrets-manager-vs-parameter-store-vs-kms-limits-cost"

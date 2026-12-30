@@ -1,0 +1,17 @@
+{
+  "region": "us-east-1",
+  "read_on": "2026-12-30",
+  "sources": [
+    "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSSystemsManager/current/us-east-1/index.json",
+    "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSSecretsManager/current/us-east-1/index.json",
+    "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/awskms/current/us-east-1/index.json"
+  ],
+  "secrets_manager": { "secret_month": 0.40, "per_10k_calls": 0.05 },
+  "parameter_store": {
+    "standard_parameter_month": 0.0,
+    "advanced_parameter_month": 0.05,
+    "per_10k_interactions_higher_throughput": 0.05,
+    "per_10k_interactions_advanced": 0.05
+  },
+  "kms": { "key_month": 1.0, "per_10k_requests": 0.03, "free_requests_month": 20000 }
+}
